@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <article class="artOne">
+        <main id="mainTwo">
+            <input type="text" id="showContent" inputmode="none" readonly>
+            <p id="showAnswer"></p>
+        </main>
+    <main id="mainOne">
+        <div class="oneDiv">
+            <button id="cancelAll" onclick="cancelIt()">C</button>
+            <button id="percentage" onclick="pressBtn('%')">%</button>
+            <button id="cancelOne" onclick="deleteOne()">⌫</button>
+            <button id="division" onclick="pressBtn('/')">&divide;</button>
+        </div>
+        <div class="oneDiv">
+            <button id="seven" onclick="pressBtn('7')">7</button>
+            <button id="eight" onclick="pressBtn('8')">8</button>
+            <button id="nine" onclick="pressBtn('9')">9</button>
+            <button id="multiplication" onclick="pressBtn('*')">x</button>
+        </div>
+        <div class="oneDiv">
+            <button id="four" onclick="pressBtn('4')">4</button>
+            <button id="five" onclick="pressBtn('5')">5</button>
+            <button id="six" onclick="pressBtn('6')">6</button>
+            <button id="subtract" onclick="pressBtn('-')">-</button>
+        </div>
+        <div class="oneDiv">
+            <button id="one" onclick="pressBtn('1')">1</button>
+            <button id="two" onclick="pressBtn('2')">2</button>
+            <button id="three" onclick="pressBtn('3')">3</button>
+            <button id="addition" onclick="pressBtn('+')">+</button>
+        </div>
+        <div class="oneDiv">
+            <button id="zero" onclick="pressBtn('0')">0</button>
+            <button id="dot" onclick="pressBtn('.')">.</button>
+            <button id="equalTo" onclick="answerTo()">=</button>
+        </div>
+    </main>
+  </article>  
+    <script src="./index.js"></script>
+</body>
+</html>

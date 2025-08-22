@@ -1,0 +1,358 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: poppins;
+}
+.artOne {
+  overflow: hidden;
+  background-color: white;
+  text-align: center;
+  padding: 5px;
+}
+#mainOne {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  background-color: rgba(0, 0, 0, 0.886);
+  margin: auto;
+  align-items: center;
+  padding: 25px;
+  width: 25%;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  overflow: hidden;
+}
+#mainTwo{
+    background-color: blue;
+    width: 29%;
+    align-items: center;
+    margin: auto;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.oneDiv {
+  display: flex;
+  gap: 45px;
+}
+#showContent {
+  width: 100%;
+  height: 8vh;
+  outline: none;
+  text-align: right;
+  margin-top: 10px;
+  background-color: blue;
+  border: none;
+  color: white;
+  font-size: 40px;
+}
+#showAnswer {
+  text-align: right;
+  width: 97.3%;
+  height: 4vh;
+  padding-right: 10px;
+  background-color: blue;
+  padding-top: 10px;
+  margin: auto;
+}
+#cancelAll {
+  background-color: transparent;
+  color: orangered;
+  padding: 12px;
+  border: none;
+  font-size: 20px;
+}
+#cancelAll:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#percentage {
+  background-color: transparent;
+  color: blue;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#percentage:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#cancelOne {
+  background-color: transparent;
+  color: blue;
+  padding: 12px;
+  border: 1px solid blue;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 20px;
+  font-size: 12px;
+}
+#cancelOne:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#division {
+  background-color: transparent;
+  color: blue;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#division:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#seven {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 26px;
+  background-color: transparent;
+}
+#seven:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#eight {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#eight:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#nine {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#nine:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#multiplication {
+  background-color: transparent;
+  color: blue;
+  padding: 12px;
+  border: none;
+  font-size: 20px;
+  width: 1.5em2;
+}
+#multiplication:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+  width: 3.4em;
+}
+#four {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#four:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#five {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#five:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#six {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#six:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#subtract {
+  background-color: transparent;
+  color: blue;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#subtract:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#one {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 26px;
+  width: 2.5rem;
+}
+#one:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#two {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#two:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#three {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#three:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#addition {
+  background-color: transparent;
+  color: blue;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#addition:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#zero {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#zero:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#dot {
+  background-color: transparent;
+  color: white;
+  padding: 12px;
+  border: none;
+  font-size: 22px;
+}
+#dot:active {
+  border: 1px white solid;
+  background-color: black;
+  padding: 25px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+#equalTo {
+  background-color: blue;
+  color: white;
+  padding: 24px;
+  border: none;
+  font-size: 30px;
+  width: 3.8em;
+  border-radius: 15px;
+}
+#equalTo:active {
+  background-color: black;
+}
+
+
+
+@media screen and (max-width: 768px) {
+  #mainOne{
+    width: 79.5%;
+  }
+  #showContent{
+    font-size: 30px;
+    background-color: black;
+  }
+  #showAnswer{
+    width: 90%;
+    background-color: black;
+    border-radius: 30px;
+  }
+  #mainTwo{
+    width: 93%;
+    background-color: black;
+     border-bottom-left-radius: 20px;
+     border-bottom-right-radius: 20px;
+  }
+  #mainOne{
+    gap: 50px;
+  }
+  #seven, #eight, #nine, #four, #five, #six, #one, #two, #three, #zero, #dot, #percentage, #division{
+    font-size: 30px;
+  }
+  #cancelAll{
+    font-size: 30px;
+  }
+}
